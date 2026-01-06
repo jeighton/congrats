@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Baba 💐</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --rose-dark: #9f1239;
+    --rose-soft: #fce7f3;
+    --champagne: #fff7ed;
+    --lavender: #f5f3ff;
+    --text-main: #3f3f46;
+    --text-soft: #6b7280;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background:
+        radial-gradient(circle at top left, var(--lavender), transparent 50%),
+        radial-gradient(circle at bottom right, var(--rose-soft), transparent 55%),
+        linear-gradient(135deg, #fff 0%, var(--champagne) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    overflow-x: hidden;
+}
+
+/* Main Card */
+.card {
+    width: 100%;
+    max-width: 820px;
+    padding: 56px 52px;
+    border-radius: 36px;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(18px);
+    box-shadow:
+        0 30px 60px rgba(0,0,0,0.12),
+        inset 0 0 0 1px rgba(255,255,255,0.4);
+    text-align: center;
+    animation: floatIn 1.2s ease;
+}
+
+/* Entry animation */
+@keyframes floatIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Headings */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--rose-dark);
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--text-soft);
+    margin-bottom: 36px;
+}
+
+/* Decorative divider */
+.divider {
+    width: 90px;
+    height: 4px;
+    margin: 32px auto;
+    background: linear-gradient(to right, transparent, var(--rose-dark), transparent);
+    border-radius: 999px;
+}
+
+/* Text */
+p {
+    font-size: 1.06rem;
+    color: var(--text-main);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Heart */
+.heart {
+    font-size: 2.8rem;
+    margin: 32px 0;
+    animation: breathe 2s ease-in-out infinite;
+}
+
+@keyframes breathe {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.18); }
+}
+
+/* Good Luck Box */
+.goodluck {
+    margin-top: 40px;
+    padding: 34px 30px;
+    border-radius: 26px;
+    background:
+        linear-gradient(135deg, rgba(255,255,255,0.8), rgba(255,255,255,0.6)),
+        linear-gradient(135deg, var(--lavender), var(--rose-soft));
+    box-shadow:
+        inset 0 0 0 1px rgba(159,18,57,0.12),
+        0 15px 30px rgba(159,18,57,0.15);
+}
+
+.goodluck h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem;
+    color: var(--rose-dark);
+    margin-bottom: 14px;
+}
+
+.goodluck p {
+    color: #7c2d12;
+    margin-bottom: 12px;
+}
+
+/* Button */
+button {
+    margin-top: 36px;
+    padding: 16px 42px;
+    border-radius: 999px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: white;
+    background: linear-gradient(135deg, #be185d, #9f1239);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 18px 40px rgba(159,18,57,0.45);
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 24px 50px rgba(159,18,57,0.55);
+}
+
+/* Hidden Message */
+.hidden-message {
+    display: none;
+    margin-top: 36px;
+    font-size: 1.05rem;
+    color: #7c2d12;
+    line-height: 1.75;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Floating hearts */
+.float {
+    position: fixed;
+    bottom: -40px;
+    font-size: 1.6rem;
+    animation: floatUp linear infinite;
+    opacity: 0.75;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    to { transform: translateY(-120vh); }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .card {
+        padding: 42px 26px;
+        border-radius: 28px;
+    }
+
+    h1 {
+        font-size: 2.3rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Congratulations, Baba</h1>
+    <!-- <div class="subtitle">A beautiful ending to a journey you never gave up on</div> -->
+
+    <div class="divider"></div>
+
+    <p>
+        Every late night, every revision, every moment you felt unsure,
+        you showed up and kept going.
+    </p>
+
+    <p>
+        This thesis is a reflection of your heart,
+        your intelligence,
+        and the quiet strength you carry every day.
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <p>
+        I am endlessly proud of you,
+        not just for finishing your thesis,
+        but for the person you are becoming.
+    </p>
+
+    <div class="goodluck">
+        <h3>Good Luck on Your Final Defense 🍀</h3>
+        <p>
+            Speak with confidence and breathe slowly.
+            You know your work better than anyone else.
+        </p>
+        <p>
+            No matter what happens,
+            I believe in you completely,
+            always.
+        </p>
+    </div>
+
+    <button onclick="reveal()">A Message From My Heart 💖</button>
+
+    <div id="secret" class="hidden-message">
+        I’ll be here cheering for you in every step,
+        today, during your defense,
+        and in every dream you chase.
+        <br><br>
+        I love you Babaaaa 💖
+    </div>
+</div>
+
+<script>
+function reveal() {
+    document.getElementById("secret").style.display = "block";
+}
+
+/* Floating hearts */
+const hearts = ["💖","💕","💗","❤️","💞"];
+for (let i = 0; i < 20; i++) {
+    const h = document.createElement("span");
+    h.className = "float";
+    h.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+    h.style.left = Math.random() * 100 + "vw";
+    h.style.animationDuration = (7 + Math.random() * 4) + "s";
+    document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
